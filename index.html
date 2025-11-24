@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CRUD Operations</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet"
+        integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <div class="tech-line-container" aria-hidden="true"></div>
+    <div class="neon-lines" aria-hidden="true">
+        <span class="line line-one"></span>
+        <span class="line line-two"></span>
+        <span class="line line-three"></span>
+        <span class="line line-four horizontal"></span>
+        <span class="line line-five horizontal"></span>
+    </div>
+    <div class="curd">
+        <div class="head">  
+            <img src="png/logo.png" alt="Code Shark logo" class="brand-logo">
+            <h2>CRUD Operations</h2> 
+            <p>Perform Create, Read, Update, and Delete operations on a list of items.</p>
+        </div>
+        <div class="inputs">
+            <input type="text" id="title" placeholder="Enter item title">
+            <div class="price">
+                <input onkeyup="getTotal()" type="number" id="price" placeholder="Enter item price">
+                <input onkeyup="getTotal()" type="number" id="texes" placeholder="Enter item texes">
+                <input onkeyup="getTotal()" type="number" id="ads" placeholder="Enter item ads">
+                <input onkeyup="getTotal()" type="number" id="discount" placeholder="Enter item discount">
+                <small id="total"></small>
+            </div>
+            <input type="number" id="count" placeholder="Enter item count">
+            <input type="text" id="category" placeholder="Enter item category">
+            <button id="submit">Create</button>
+        </div>
+        <div class="output">
+            <div class="searchBlock">
+                <input onkeyup="searchData(this.value)" type="text" id="search" placeholder="Search">
+                <div class="btnSearch">
+                    <button onclick="getSearchMood(this.id)" id="searchTitle">Search by Title</button>
+                    <button onclick="getSearchMood(this.id)" id="searchCategory">Search by Category</button>
+
+             </div>
+        </div>
+            <div class="stats">
+                <span id="productSummary">Products: 0 | Items: 0</span>
+                <span id="searchSummary"></span>
+            </div>
+             <div class="deleteAll" id="deleteAll">
+            </div>
+             <table>
+                
+                    <tr>
+                        <th>ID</th>
+                        <th>Title</th>
+                        <th>Count</th>
+                        <th>Price</th>
+                        <th>Texes</th>
+                        <th>Ads</th>
+                        <th>Discount</th>
+                        <th>Total</th>
+                        <th>Category</th>
+                        <th>Update</th>
+                        <th>Delete</th>
+                    </tr>
+                    <tbody id="tBody">
+                   
+                    </tbody>
+                </table> 
+        </div>
+    </div>       
+
+
+
+    <script src="main.js"></script>
+</html>
